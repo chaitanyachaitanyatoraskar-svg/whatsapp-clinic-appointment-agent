@@ -1,0 +1,23 @@
+# Python & Virtualenv
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Local SQLite database
+*.db
+*.sqlite
+*.sqlite3
+appointments.db
+
+# Node.js & WhatsApp Web session cache
+node_modules/
+*/node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
